@@ -138,9 +138,12 @@ Made by the fork's owner, in this order. Later work assumes them.
     `docs/8P-STATUS.md` lists the bug classes it met; the pitfall below adds the ones found adopting it.
 12. **libultraship from the owner's fork** (2026-11-20): controller ports 5 to 8 need libultraship's ControlDeck to
     have 8 ports. The submodule follows branch `eight-ports` of
-    [NickStrupat/libultraship](https://github.com/NickStrupat/libultraship), upstream plus one commit: a
+    [NickStrupat/libultraship](https://github.com/NickStrupat/libultraship), upstream plus a few commits: a
     `LUS_MAX_PORTS` CMake setting (default 4) that sets `MAXCONTROLLERS`, the ports that ignore a new gamepad, and the
-    Input Editor's port tabs. The game sets it to 8 (`cmake/dependencies/common.cmake`). It can go upstream as a PR.
+    Input Editor's port tabs. The game sets it to 8 (`cmake/dependencies/common.cmake`). Then two small fixes: each
+    gamepad's name button gets its own ImGui ID, and on macOS a `SHIP_HOME` makes its own folder instead of an empty
+    `~/Library/Application Support/<last part of SHIP_HOME>` (every test run used to leave one there). Each can go
+    upstream as a PR.
 
 ## How it works
 

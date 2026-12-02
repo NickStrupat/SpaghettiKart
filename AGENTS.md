@@ -15,8 +15,8 @@ cmake --build build-web                      # the browser build: build-web/web/
 
 The game needs the extracted `mk64.o2r` (on macOS in `~/Library/Application Support/SpaghettiKart/`).
 
-The `libultraship` submodule is the owner's fork, branch `eight-ports` (upstream plus 8 controller ports, see
-decision 12 in `docs/NETPLAY.md`).
+The `libultraship` submodule is the owner's fork, branch `eight-ports` (upstream plus 8 controller ports and two
+small fixes, see decision 12 in `docs/NETPLAY.md`).
 
 The app targets macOS 15 (`CMAKE_OSX_DEPLOYMENT_TARGET` in `CMakeLists.txt`) and bundles its libraries, so it can be
 copied to another Mac. Homebrew's SDL2 and libzip only run on the newest macOS; `build-cmake` is configured against
